@@ -1,4 +1,4 @@
-import { Connection, PublicKey } from '@solana/web3.js';
+import { Connection } from '@solana/web3.js';
 import { DEXInterface, PriceQuote } from '../types';
 import { Logger } from '../utils/helpers';
 
@@ -10,7 +10,7 @@ export class OrcaDEX implements DEXInterface {
     this.connection = connection;
   }
 
-  async getPrice(tokenA: string, tokenB: string, amount: number): Promise<PriceQuote | null> {
+  async getPrice(tokenA: string, tokenB: string, _amount: number): Promise<PriceQuote | null> {
     try {
       // Note: This is a simplified implementation
       // In production, you would use @orca-so/sdk to:

@@ -1,6 +1,6 @@
 import { Connection, Keypair } from '@solana/web3.js';
 import { ArbitrageOpportunity, Config, DEXInterface, PriceQuote, TokenInfo } from './types';
-import { Logger, calculateProfitPercentage, formatNumber } from './utils/helpers';
+import { Logger, calculateProfitPercentage, formatNumber, sleep } from './utils/helpers';
 import { RaydiumDEX } from './dexes/raydium';
 import { OrcaDEX } from './dexes/orca';
 import { MeteoraDEX } from './dexes/meteora';
@@ -62,7 +62,7 @@ export class ArbitrageBot {
       }
 
       // Wait before next check
-      await this.sleep(this.config.checkIntervalMs);
+      await sleep(this.config.checkIntervalMs);
     }
   }
 
@@ -81,7 +81,10 @@ export class ArbitrageBot {
   }
 
   private async findArbitrage(tokenA: TokenInfo, tokenB: TokenInfo): Promise<void> {
-    const amount = 1; // Check with 1 unit for price comparison
+    // Note: Using 1 unit as a standard for price comparison across DEXes
+    // In production, consider making this configurable per token pair based on
+    // token decimals and liquidity
+    const amount = 1;
     
     // Get prices from all DEXes
     const prices: Map<string, PriceQuote | null> = new Map();
@@ -162,8 +165,9 @@ export class ArbitrageBot {
     // In production, you would:
     // 1. Buy on the cheaper DEX
     // 2. Wait for transaction confirmation
-    // 3. Sell on the more expensive DEX
-    // 4. Handle errors and rollbacks
+    // 3. Calculate actual amount received from buy
+    // 4. Sell the received amount on the more expensive DEX
+    // 5. Handle errors and rollbacks
     
     const buyDex = this.dexes.find(d => d.name === opportunity.buyDex);
     const sellDex = this.dexes.find(d => d.name === opportunity.sellDex);
@@ -180,20 +184,20 @@ export class ArbitrageBot {
         this.config.maxTradeSizeSOL
       );
       Logger.success(`✅ Buy transaction: ${buyTxSig}`);
+      
+      // In production: Wait for confirmation and get actual output amount
+      await sleep(1000);
     }
 
     // Execute sell trade
+    // Note: In production, use the actual amount received from the buy trade
     if (sellDex.executeTrade) {
       const sellTxSig = await sellDex.executeTrade(
         opportunity.tokenB.mint,
         opportunity.tokenA.mint,
-        this.config.maxTradeSizeSOL
+        this.config.maxTradeSizeSOL // Should use actual amount from buy
       );
       Logger.success(`✅ Sell transaction: ${sellTxSig}`);
     }
-  }
-
-  private sleep(ms: number): Promise<void> {
-    return new Promise(resolve => setTimeout(resolve, ms));
   }
 }

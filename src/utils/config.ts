@@ -1,5 +1,6 @@
 import { Config } from '../types';
 import dotenv from 'dotenv';
+import { Logger } from './helpers';
 
 dotenv.config();
 
@@ -15,7 +16,7 @@ export function loadConfig(): Config {
   };
 
   if (!config.walletPrivateKey) {
-    console.warn('⚠️  Warning: WALLET_PRIVATE_KEY not set. Trading will not work.');
+    Logger.warn('⚠️  Warning: WALLET_PRIVATE_KEY not set. Trading will not work.');
   }
 
   return config;
@@ -23,22 +24,22 @@ export function loadConfig(): Config {
 
 export function validateConfig(config: Config): boolean {
   if (config.minProfitPercentage < 0) {
-    console.error('MIN_PROFIT_PERCENTAGE must be positive');
+    Logger.error('MIN_PROFIT_PERCENTAGE must be positive');
     return false;
   }
 
   if (config.maxTradeSizeSOL <= 0) {
-    console.error('MAX_TRADE_SIZE_SOL must be positive');
+    Logger.error('MAX_TRADE_SIZE_SOL must be positive');
     return false;
   }
 
   if (config.slippageTolerance < 0 || config.slippageTolerance > 100) {
-    console.error('SLIPPAGE_TOLERANCE must be between 0 and 100');
+    Logger.error('SLIPPAGE_TOLERANCE must be between 0 and 100');
     return false;
   }
 
   if (config.checkIntervalMs < 1000) {
-    console.error('CHECK_INTERVAL_MS must be at least 1000ms');
+    Logger.error('CHECK_INTERVAL_MS must be at least 1000ms');
     return false;
   }
 

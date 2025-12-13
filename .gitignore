@@ -1,21 +1,74 @@
-# Dependency directories
+# ==============================================================================
+# SOLANA TRADING BOT .GITIGNORE
+# ==============================================================================
+
+# Node.js Dependencies
 node_modules/
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
 
-# Environment variables
+# Environment Variables & Secrets
 .env
+.env.*
+!.env.example
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# Sensitive files
+# CRITICAL: Private Keys & Wallets (NEVER COMMIT THESE!)
 keys/
+keypairs/
+wallets/
 *.json
 !package.json
 !package-lock.json
+!tsconfig.json
+!.vscode/*.json
 
-# OS generated files
+# Solana CLI & Anchor
+.anchor/
+target/
+.solana/
+test-ledger/
+
+# Trading Bot Specific - Cache & Generated Files
+pool_registry_cache***.json
+pool_registry_cache_CLEANED***.json
+pool_addresses_only***.json
+pool_analysis_report***.json
+all_pools_*.json
+static_pools_built.json
+pool_registry_comprehensive***.json
+***.js
+***.json
+
+# Output & Logs
+output/
+logs/
+*.log
+log-*
+trading_logs/
+execution_logs/
+
+# Runtime & Temporary
+pids/
+*.pid
+*.seed
+*.pid.lock
+tmp/
+temp/
+.cache/
+
+# Build & Distribution
+dist/
+build/
+lib/
+coverage/
+
+# OS Files
 .DS_Store
 .DS_Store?
 ._*
@@ -24,53 +77,21 @@ keys/
 ehthumbs.db
 Thumbs.db
 
-# IDE/Editor files
-.vscode/
+# IDE/Editor
+.vscode/settings.json
+.vscode/launch.json
 .idea/
 *.swp
 *.swo
 *~
+.history/
 
-# Logs
-logs
-*.log
-
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage directory used by tools like istanbul
+# Testing
+.nyc_output/
 coverage/
+*.lcov
 
-# Compiled binary addons
-build/Release
-
-# Temporary folders
-tmp/
-temp/
-
-# Output directories
-output/
-
-# Cache files
-.cache/
-.parcel-cache/
-
-# Build directories
-dist/
-build/
-
-# Specific to your project - cache files and generated files
-pool_registry_cache***.json
-pool_registry_cache_CLEANED***.json
-pool_addresses_only***.json
-pool_analysis_report***.json
-all_pools_*.json
-static_pools_built.json
-pool_registry_comprehensive***.json
-
-# Files with *** in name (seem to be generated/temporary)
-***.js
-***.json
+# Backup files
+*.bak
+*.backup
+*~

@@ -1,0 +1,2365 @@
+{
+  "version": "1.0",
+  "timestamp": "2025-12-01T11:37:23.074Z",
+  "pools": [
+    {
+      "poolAddress": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "USDC",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "67763102420796",
+          "decimals": 9,
+          "uiAmount": 67763.102420796,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "16263144580991",
+          "decimals": 6,
+          "uiAmount": 16263144.580991,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "239.999999",
+        "tokenAPerTokenB": "0.004166",
+        "description": "239.999999 USDC per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 32526289.09,
+        "tokenA_USD": 16263144.51,
+        "tokenB_USD": 16263144.58
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.069Z"
+      }
+    },
+    {
+      "poolAddress": "C9U2Ksk6KKWvLEeo5yUQ7Xu46X7NzeBJtd9PBfuXaUSM",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "FARTCOIN",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "7098236710117",
+          "decimals": 9,
+          "uiAmount": 7098.236710117,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "1703576810428",
+          "decimals": 6,
+          "uiAmount": 1703576.810428,
+          "symbol": "FARTCOIN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "239.999999",
+        "tokenAPerTokenB": "0.004166",
+        "description": "239.999999 FARTCOIN per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 3407153.61,
+        "tokenA_USD": 1703576.8,
+        "tokenB_USD": 1703576.81
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.069Z"
+      }
+    },
+    {
+      "poolAddress": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "cBTC",
+        "tokenB": "USDC",
+        "tokenMintA": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "290480061112312",
+          "decimals": 8,
+          "uiAmount": 2904800.61112312,
+          "symbol": "cBTC"
+        },
+        "tokenB": {
+          "amount": "2904800611123",
+          "decimals": 6,
+          "uiAmount": 2904800.611123,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per cBTC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 5809598.32,
+        "tokenA_USD": 2904797.71,
+        "tokenB_USD": 2904800.61
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "jitoSOL",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "65498278859716",
+          "decimals": 9,
+          "uiAmount": 65498.278859716,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "15719586926332079",
+          "decimals": 9,
+          "uiAmount": 15719586.926332079,
+          "symbol": "jitoSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 jitoSOL per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 31439173.85,
+        "tokenA_USD": 15719586.93,
+        "tokenB_USD": 15719586.93
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "WBTC",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "11081659474171",
+          "decimals": 9,
+          "uiAmount": 11081.659474171,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "265959827380111",
+          "decimals": 8,
+          "uiAmount": 2659598.27380111,
+          "symbol": "WBTC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 WBTC per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 5319196.55,
+        "tokenA_USD": 2659598.27,
+        "tokenB_USD": 2659598.27
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "JLP",
+        "tokenB": "USDC",
+        "tokenMintA": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "5089072780024",
+          "decimals": 6,
+          "uiAmount": 5089072.780024,
+          "symbol": "JLP"
+        },
+        "tokenB": {
+          "amount": "5089072780024",
+          "decimals": 6,
+          "uiAmount": 5089072.780024,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 USDC per JLP"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 10178145.56,
+        "tokenA_USD": 5089072.78,
+        "tokenB_USD": 5089072.78
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "CeaZcxBNLpJWtxzt58qQmfMBtJY8pQLvursXTJYGQpbN",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "cBTC",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "21848598149709",
+          "decimals": 9,
+          "uiAmount": 21848.598149709,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "524366355593028",
+          "decimals": 8,
+          "uiAmount": 5243663.55593028,
+          "symbol": "cBTC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 cBTC per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 10487327.11,
+        "tokenA_USD": 5243663.56,
+        "tokenB_USD": 5243663.56
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "WETH",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "8449752252588",
+          "decimals": 9,
+          "uiAmount": 8449.752252588,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "202794054062128",
+          "decimals": 8,
+          "uiAmount": 2027940.54062128,
+          "symbol": "WETH"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 WETH per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4055881.08,
+        "tokenA_USD": 2027940.54,
+        "tokenB_USD": 2027940.54
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "JLP",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "7727648956404",
+          "decimals": 9,
+          "uiAmount": 7727.648956404,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "1854635749537",
+          "decimals": 6,
+          "uiAmount": 1854635.749537,
+          "symbol": "JLP"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 JLP per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 3709271.5,
+        "tokenA_USD": 1854635.75,
+        "tokenB_USD": 1854635.75
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "JUP",
+        "tokenB": "SOL",
+        "tokenMintA": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1361222862428",
+          "decimals": 6,
+          "uiAmount": 1361222.862428,
+          "symbol": "JUP"
+        },
+        "tokenB": {
+          "amount": "5671761926786",
+          "decimals": 9,
+          "uiAmount": 5671.761926786,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "239.999999",
+        "description": "0.004166 SOL per JUP"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 11342.62,
+        "tokenA_USD": 5670.85,
+        "tokenB_USD": 5671.76
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "JupSOL",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "3540312494522",
+          "decimals": 9,
+          "uiAmount": 3540.312494522,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "849674998685299",
+          "decimals": 9,
+          "uiAmount": 849674.998685299,
+          "symbol": "JupSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 JupSOL per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1699350,
+        "tokenA_USD": 849675,
+        "tokenB_USD": 849675
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "KMNO",
+        "tokenB": "USDC",
+        "tokenMintA": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1374327335634",
+          "decimals": 6,
+          "uiAmount": 1374327.335634,
+          "symbol": "KMNO"
+        },
+        "tokenB": {
+          "amount": "1374327335634",
+          "decimals": 6,
+          "uiAmount": 1374327.335634,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 USDC per KMNO"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2748654.67,
+        "tokenA_USD": 1374327.34,
+        "tokenB_USD": 1374327.34
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2686098374596565",
+          "decimals": 9,
+          "uiAmount": 2686098.374596565,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "2686098374596",
+          "decimals": 6,
+          "uiAmount": 2686098.374596,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 5372194.06,
+        "tokenA_USD": 2686095.69,
+        "tokenB_USD": 2686098.37
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "USDC",
+        "tokenB": "USDT",
+        "tokenMintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tokenMintB": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "611895801073",
+          "decimals": 6,
+          "uiAmount": 611895.801073,
+          "symbol": "USDC"
+        },
+        "tokenB": {
+          "amount": "611895801073",
+          "decimals": 6,
+          "uiAmount": 611895.801073,
+          "symbol": "USDT"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 USDT per USDC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1223791.6,
+        "tokenA_USD": 611895.8,
+        "tokenB_USD": 611895.8
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "68soqftZg4HL1Dcis5hMgkLKU9qyC8qbn5JzLhrxhgi9",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDT",
+        "tokenMintA": "9zNQRsGLjNKwCUU5Gq5LR8beUCPzQMVMqKAi3SSZh54u",
+        "tokenMintB": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2638267471548080",
+          "decimals": 9,
+          "uiAmount": 2638267.47154808,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "2638267471548",
+          "decimals": 6,
+          "uiAmount": 2638267.471548,
+          "symbol": "USDT"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDT per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 5276532.3,
+        "tokenA_USD": 2638264.83,
+        "tokenB_USD": 2638267.47
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.070Z"
+      }
+    },
+    {
+      "poolAddress": "5hWJUNTtEtKmKgDXpthJXXRRmJrz5vJ7uJzrUNVdrwLg",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "USDC",
+        "tokenB": "jitoSOL",
+        "tokenMintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tokenMintB": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "581192003714",
+          "decimals": 6,
+          "uiAmount": 581192.003714,
+          "symbol": "USDC"
+        },
+        "tokenB": {
+          "amount": "581192003714397",
+          "decimals": 9,
+          "uiAmount": 581192.003714397,
+          "symbol": "jitoSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "0.999999",
+        "description": "1.000000 jitoSOL per USDC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1162384.01,
+        "tokenA_USD": 581192,
+        "tokenB_USD": 581192
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "JTO",
+        "tokenB": "jitoSOL",
+        "tokenMintA": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+        "tokenMintB": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "3376405789257358",
+          "decimals": 9,
+          "uiAmount": 3376405.789257358,
+          "symbol": "JTO"
+        },
+        "tokenB": {
+          "amount": "3376405789257358",
+          "decimals": 9,
+          "uiAmount": 3376405.789257358,
+          "symbol": "jitoSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 jitoSOL per JTO"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 6752811.58,
+        "tokenA_USD": 3376405.79,
+        "tokenB_USD": 3376405.79
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "ENrEBzFdNp8mZ11j1wXYZ5mbyX5yA3Z4t9ALbBKtZ2RD",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "SOL",
+        "tokenMintA": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "586626230819125",
+          "decimals": 9,
+          "uiAmount": 586626.230819125,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "2444275961746",
+          "decimals": 9,
+          "uiAmount": 2444.275961746,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "240.000000",
+        "description": "0.004166 SOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4888.16,
+        "tokenA_USD": 2443.88,
+        "tokenB_USD": 2444.28
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "5074723911646431",
+          "decimals": 9,
+          "uiAmount": 5074723.911646431,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "5074723911646",
+          "decimals": 6,
+          "uiAmount": 5074723.911646,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 10149442.75,
+        "tokenA_USD": 5074718.84,
+        "tokenB_USD": 5074723.91
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "5xfKkFmhzNhHKTFUkh4PJmHSWB6LpRvhJcUMKzPP6md2",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "jitoSOL",
+        "tokenMintA": "WFRGSWjaz8tbAxsJitmbfRuFV2mSNwy7BMWcCwaA28U",
+        "tokenMintB": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1832797814417992",
+          "decimals": 9,
+          "uiAmount": 1832797.814417992,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "1832797814417992",
+          "decimals": 9,
+          "uiAmount": 1832797.814417992,
+          "symbol": "jitoSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 jitoSOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 3665595.63,
+        "tokenA_USD": 1832797.81,
+        "tokenB_USD": 1832797.81
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "8phK65jxmTPEN158xLgSr4oZvssw9SyTErpNZj3g7px4",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "bSOL",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "3529006672390",
+          "decimals": 9,
+          "uiAmount": 3529.00667239,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "846961601373787",
+          "decimals": 9,
+          "uiAmount": 846961.601373787,
+          "symbol": "bSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 bSOL per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1693923.2,
+        "tokenA_USD": 846961.6,
+        "tokenB_USD": 846961.6
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "AmXR6YeshKfnx23gQpJkktUXoGb7cAXi5hWk3w2pw1a3",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "UNKNOWN",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2619990591791",
+          "decimals": 9,
+          "uiAmount": 2619.990591791,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "628797742029842",
+          "decimals": 9,
+          "uiAmount": 628797.742029842,
+          "symbol": "UNKNOWN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 UNKNOWN per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1257595.48,
+        "tokenA_USD": 628797.74,
+        "tokenB_USD": 628797.74
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "GExy9FLjGXMLRxNr4MMYFKG6dwXbepidB7oELNpopcRD",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "jitoSOL",
+        "tokenMintA": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+        "tokenMintB": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2437873137370253",
+          "decimals": 9,
+          "uiAmount": 2437873.137370253,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "2437873137370253",
+          "decimals": 9,
+          "uiAmount": 2437873.137370253,
+          "symbol": "jitoSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 jitoSOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4875746.27,
+        "tokenA_USD": 2437873.14,
+        "tokenB_USD": 2437873.14
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "PENGU",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "5113782028170",
+          "decimals": 9,
+          "uiAmount": 5113.78202817,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "1227307686760",
+          "decimals": 6,
+          "uiAmount": 1227307.68676,
+          "symbol": "PENGU"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "239.999999",
+        "tokenAPerTokenB": "0.004166",
+        "description": "239.999999 PENGU per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2454615.37,
+        "tokenA_USD": 1227307.68,
+        "tokenB_USD": 1227307.69
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "BONK",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2379461753604",
+          "decimals": 9,
+          "uiAmount": 2379.461753604,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "57107082086",
+          "decimals": 5,
+          "uiAmount": 571070.82086,
+          "symbol": "BONK"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "239.999999",
+        "tokenAPerTokenB": "0.004166",
+        "description": "239.999999 BONK per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1142141.64,
+        "tokenA_USD": 571070.82,
+        "tokenB_USD": 571070.82
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.071Z"
+      }
+    },
+    {
+      "poolAddress": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "BONK",
+        "tokenB": "USDC",
+        "tokenMintA": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "55399725679",
+          "decimals": 5,
+          "uiAmount": 553997.25679,
+          "symbol": "BONK"
+        },
+        "tokenB": {
+          "amount": "553997256799",
+          "decimals": 6,
+          "uiAmount": 553997.256799,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "0.999999",
+        "description": "1.000000 USDC per BONK"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1107994.51,
+        "tokenA_USD": 553997.26,
+        "tokenB_USD": 553997.26
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "AwdyoUww9GSFPEhZswtfpVcVzk9AQi7HbgRHQK3FZxe5",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "UNKNOWN",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "gkHuGZ7Wp78xj1DhPYZaT332mZgLFWFYUKTfP4jmzBT"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "65118775210993",
+          "decimals": 9,
+          "uiAmount": 65118.775210993,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "15628506050638355",
+          "decimals": 9,
+          "uiAmount": 15628506.050638355,
+          "symbol": "UNKNOWN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 UNKNOWN per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 31257012.1,
+        "tokenA_USD": 15628506.05,
+        "tokenB_USD": 15628506.05
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "27ExzqiGapKFd6NhffapRfdSkuykTVUqY5qeuNnrzBNm",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "ORE",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "3290888477205",
+          "decimals": 9,
+          "uiAmount": 3290.888477205,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "78981323452923540",
+          "decimals": 11,
+          "uiAmount": 789813.2345292354,
+          "symbol": "ORE"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 ORE per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1579626.47,
+        "tokenA_USD": 789813.23,
+        "tokenB_USD": 789813.23
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "ies9H9m19fZDxfDeMVRLHCvuTVM9WMTP5ViTcLmfgZc",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "UNKNOWN",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "2riX3sqar6budJw7qE2PKXKgYuSbmeCp63qxU8MRsoLx"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "475956901767452",
+          "decimals": 9,
+          "uiAmount": 475956.901767452,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "114229656424188630",
+          "decimals": 9,
+          "uiAmount": 114229656.42418863,
+          "symbol": "UNKNOWN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 UNKNOWN per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 228459312.85,
+        "tokenA_USD": 114229656.42,
+        "tokenB_USD": 114229656.42
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "8hcwA1hr1bLGLHXBCadXWDgxsc1BTe4hAKPcQgTVNXL4",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "A9mUU4qviSctJVPJdBJWkb28deg915LYJKrzQ19ji3FM",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1012652426549027",
+          "decimals": 9,
+          "uiAmount": 1012652.426549027,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "1012652426549",
+          "decimals": 6,
+          "uiAmount": 1012652.426549,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2025303.84,
+        "tokenA_USD": 1012651.41,
+        "tokenB_USD": 1012652.43
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "7FcvD7B7GZKJjNUuRAX8exMkMkHPsptwFrqhtLf5c4rf",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "jitoSOL",
+        "tokenMintA": "ezSoL6fY1PVdJcJsUpe5CM3xkfmy3zoVCABybm5WtiC",
+        "tokenMintB": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1158844343029152",
+          "decimals": 9,
+          "uiAmount": 1158844.343029152,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "1158844343029152",
+          "decimals": 9,
+          "uiAmount": 1158844.343029152,
+          "symbol": "jitoSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 jitoSOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2317688.69,
+        "tokenA_USD": 1158844.34,
+        "tokenB_USD": 1158844.34
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "D3LWymVUGhgKKJ33vKq8oHUaGwSuJPTPjnke9QHEXNqz",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "4904332311618210",
+          "decimals": 9,
+          "uiAmount": 4904332.31161821,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "4904332311618",
+          "decimals": 6,
+          "uiAmount": 4904332.311618,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 9808659.72,
+        "tokenA_USD": 4904327.41,
+        "tokenB_USD": 4904332.31
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "BVXNG6BrL2Tn3NmppnMeXHjBHTaQSnSnLE99JKwZSWPg",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "mSOL",
+        "tokenMintA": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+        "tokenMintB": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "888306205516525",
+          "decimals": 9,
+          "uiAmount": 888306.205516525,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "888306205516525",
+          "decimals": 9,
+          "uiAmount": 888306.205516525,
+          "symbol": "mSOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 mSOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1776612.41,
+        "tokenA_USD": 888306.21,
+        "tokenB_USD": 888306.21
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "EE1i59YUAELZj4qe8sHgsYd7wYuwe2YRoJMmkCjJEiGt",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "USDC",
+        "tokenB": "UNKNOWN",
+        "tokenMintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tokenMintB": "FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1430652843168",
+          "decimals": 6,
+          "uiAmount": 1430652.843168,
+          "symbol": "USDC"
+        },
+        "tokenB": {
+          "amount": "1430652843168143",
+          "decimals": 9,
+          "uiAmount": 1430652.843168143,
+          "symbol": "UNKNOWN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "0.999999",
+        "description": "1.000000 UNKNOWN per USDC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2861305.69,
+        "tokenA_USD": 1430652.84,
+        "tokenB_USD": 1430652.84
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "6b3pGVYwAemYXuCQCH2qQee3zyp3nzeqgpoyxUXSCQbc",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "SOL",
+        "tokenMintA": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "506257772120914",
+          "decimals": 9,
+          "uiAmount": 506257.772120914,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "2109407383837",
+          "decimals": 9,
+          "uiAmount": 2109.407383837,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "240.000000",
+        "description": "0.004166 SOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4218.48,
+        "tokenA_USD": 2109.07,
+        "tokenB_USD": 2109.41
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "EsHdGQHE9ehPpEeJkPYZBLqMWptAXHJtQcb91mLL1Ef7",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "UNKNOWN",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "J4pQFnqAUTg9m7n6Qxgw1VvGvEGmSZGqH2tyKhGPwMtB"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "70509272839890",
+          "decimals": 9,
+          "uiAmount": 70509.27283989,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "16922225481573630",
+          "decimals": 9,
+          "uiAmount": 16922225.48157363,
+          "symbol": "UNKNOWN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 UNKNOWN per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 33844450.96,
+        "tokenA_USD": 16922225.48,
+        "tokenB_USD": 16922225.48
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "7riFsDxbskTqDtCSjev2jN9hyAJqeKmbWqgfiWD6ikUC",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "3285301219588725",
+          "decimals": 9,
+          "uiAmount": 3285301.219588725,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "3285301219588",
+          "decimals": 6,
+          "uiAmount": 3285301.219588,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 6570599.15,
+        "tokenA_USD": 3285297.93,
+        "tokenB_USD": 3285301.22
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.072Z"
+      }
+    },
+    {
+      "poolAddress": "49qy7oiG4U47N9cSWNSGuzMZnujJDG83XjBU4ffsSMVU",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "5wrKvxyGz63psZAjn9zABKgQH9VaCiYehPCCHFLYTrQa",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "685896837981212",
+          "decimals": 9,
+          "uiAmount": 685896.837981212,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "685896837981",
+          "decimals": 6,
+          "uiAmount": 685896.837981,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1371792.99,
+        "tokenA_USD": 685896.15,
+        "tokenB_USD": 685896.84
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "5wiH1U8kccWcQoES2RMM8cjkdXGaDNwMFMhmyGM75aGS",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "USDC",
+        "tokenB": "UNKNOWN",
+        "tokenMintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tokenMintB": "GzX1ireZDU865FiMaKrdVB1H6AE8LAqWYCg6chrMrfBw"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1485581584306",
+          "decimals": 6,
+          "uiAmount": 1485581.584306,
+          "symbol": "USDC"
+        },
+        "tokenB": {
+          "amount": "1485581584306992",
+          "decimals": 9,
+          "uiAmount": 1485581.584306992,
+          "symbol": "UNKNOWN"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "0.999999",
+        "description": "1.000000 UNKNOWN per USDC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2971163.17,
+        "tokenA_USD": 1485581.58,
+        "tokenB_USD": 1485581.58
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "A71MKqVNXddGMPpxpj1qGqwaVxmKxsGuWoyb61DGUpur",
+      "dex": "orca",
+      "type": "whirlpool",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDT",
+        "tokenMintA": "3xvLSHrLcM7246X1vu34cM9gNX741kQrzqj6T2HhLvXp",
+        "tokenMintB": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "632013327415402",
+          "decimals": 9,
+          "uiAmount": 632013.327415402,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "632013327415",
+          "decimals": 6,
+          "uiAmount": 632013.327415,
+          "symbol": "USDT"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDT per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1264026.02,
+        "tokenA_USD": 632012.7,
+        "tokenB_USD": 632013.33
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "USDC",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "8949692800800",
+          "decimals": 9,
+          "uiAmount": 8949.6928008,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "2147926272192",
+          "decimals": 6,
+          "uiAmount": 2147926.272192,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 USDC per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4295852.54,
+        "tokenA_USD": 2147926.27,
+        "tokenB_USD": 2147926.27
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "USDC",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2967968448150",
+          "decimals": 9,
+          "uiAmount": 2967.96844815,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "712312427556",
+          "decimals": 6,
+          "uiAmount": 712312.427556,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "240.000000",
+        "tokenAPerTokenB": "0.004166",
+        "description": "240.000000 USDC per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 1424624.86,
+        "tokenA_USD": 712312.43,
+        "tokenB_USD": 712312.43
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "Gb1tsw1255Q3V17fexsfNuvXbvoCvM1oKCmYUjrTVhVJ",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "SOL",
+        "tokenMintA": "CaAkNuMqWc87arZ7Aw8wp82K34SxtAf2J6uR7VW47cmU",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "535539744364627",
+          "decimals": 9,
+          "uiAmount": 535539.744364627,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "2231415601519",
+          "decimals": 9,
+          "uiAmount": 2231.415601519,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "240.000000",
+        "description": "0.004166 SOL per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4462.47,
+        "tokenA_USD": 2231.06,
+        "tokenB_USD": 2231.42
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "9SMp4yLKGtW9TnLimfVPkDARsyNSfJw43WMke4r7KoZj",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "UNKNOWN",
+        "tokenB": "USDC",
+        "tokenMintA": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1140028570725020",
+          "decimals": 9,
+          "uiAmount": 1140028.57072502,
+          "symbol": "UNKNOWN"
+        },
+        "tokenB": {
+          "amount": "1140028570725",
+          "decimals": 6,
+          "uiAmount": 1140028.570725,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.999999",
+        "tokenAPerTokenB": "1.000000",
+        "description": "0.999999 USDC per UNKNOWN"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 2280056,
+        "tokenA_USD": 1140027.43,
+        "tokenB_USD": 1140028.57
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "F1KKNyUCsQcZLRjwQ4abX6Ri8gDAQ46nHwSHFKA5sFQv",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "USDC",
+        "tokenB": "CLOUD",
+        "tokenMintA": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tokenMintB": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2100010190985",
+          "decimals": 6,
+          "uiAmount": 2100010.190985,
+          "symbol": "USDC"
+        },
+        "tokenB": {
+          "amount": "2100010190985957",
+          "decimals": 9,
+          "uiAmount": 2100010.190985957,
+          "symbol": "CLOUD"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "0.999999",
+        "description": "1.000000 CLOUD per USDC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4200020.38,
+        "tokenA_USD": 2100010.19,
+        "tokenB_USD": 2100010.19
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "J2Gsg3xTDjM8UZjKdEqzBeDwitHb2Ux6TSBX5RzsE42r",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "JLP",
+        "tokenB": "SOL",
+        "tokenMintA": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "564388401135",
+          "decimals": 6,
+          "uiAmount": 564388.401135,
+          "symbol": "JLP"
+        },
+        "tokenB": {
+          "amount": "2351618338062",
+          "decimals": 9,
+          "uiAmount": 2351.618338062,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "240.000000",
+        "description": "0.004166 SOL per JLP"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 4702.86,
+        "tokenA_USD": 2351.24,
+        "tokenB_USD": 2351.62
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "SOL",
+        "tokenB": "USDC",
+        "tokenMintA": "So11111111111111111111111111111111111111112",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "20791793069457",
+          "decimals": 9,
+          "uiAmount": 20791.793069457,
+          "symbol": "SOL"
+        },
+        "tokenB": {
+          "amount": "4990030336669",
+          "decimals": 6,
+          "uiAmount": 4990030.336669,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "239.999999",
+        "tokenAPerTokenB": "0.004166",
+        "description": "239.999999 USDC per SOL"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 9980060.65,
+        "tokenA_USD": 4990030.32,
+        "tokenB_USD": 4990030.34
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "5SHjDACvwtox5nY8kpWNYyaceWjtTG8C6L821D9Gtpjf",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "JLP",
+        "tokenB": "USDC",
+        "tokenMintA": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+        "tokenMintB": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "1972760603186",
+          "decimals": 6,
+          "uiAmount": 1972760.603186,
+          "symbol": "JLP"
+        },
+        "tokenB": {
+          "amount": "1972760603186",
+          "decimals": 6,
+          "uiAmount": 1972760.603186,
+          "symbol": "USDC"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "1.000000",
+        "tokenAPerTokenB": "1.000000",
+        "description": "1.000000 USDC per JLP"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 3945521.21,
+        "tokenA_USD": 1972760.6,
+        "tokenB_USD": 1972760.6
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.073Z"
+      }
+    },
+    {
+      "poolAddress": "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "USELESS",
+        "tokenB": "SOL",
+        "tokenMintA": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "2238175672381",
+          "decimals": 6,
+          "uiAmount": 2238175.672381,
+          "symbol": "USELESS"
+        },
+        "tokenB": {
+          "amount": "9325731968256",
+          "decimals": 9,
+          "uiAmount": 9325.731968256,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "239.999999",
+        "description": "0.004166 SOL per USELESS"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 18649.97,
+        "tokenA_USD": 9324.24,
+        "tokenB_USD": 9325.73
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.074Z"
+      }
+    },
+    {
+      "poolAddress": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+      "dex": "meteora",
+      "type": "dlmm",
+      "pair": {
+        "tokenA": "WBTC",
+        "tokenB": "SOL",
+        "tokenMintA": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "tokenMintB": "So11111111111111111111111111111111111111112"
+      },
+      "reserves": {
+        "tokenA": {
+          "amount": "65185374282395",
+          "decimals": 8,
+          "uiAmount": 651853.74282395,
+          "symbol": "WBTC"
+        },
+        "tokenB": {
+          "amount": "2716057261766",
+          "decimals": 9,
+          "uiAmount": 2716.057261766,
+          "symbol": "SOL"
+        }
+      },
+      "price": {
+        "tokenBPerTokenA": "0.004166",
+        "tokenAPerTokenB": "240.000000",
+        "description": "0.004166 SOL per WBTC"
+      },
+      "fees": {
+        "feePct": "0.003",
+        "feeRate": "0.300",
+        "feeBps": 30,
+        "description": "0.300% trading fee"
+      },
+      "liquidity": {
+        "totalUSD": 5431.68,
+        "tokenA_USD": 2715.62,
+        "tokenB_USD": 2716.06
+      },
+      "metadata": {
+        "activeBinId": null,
+        "binStep": null,
+        "isActive": true,
+        "lastUpdated": "2025-12-01T11:37:23.074Z"
+      }
+    }
+  ],
+  "metadata": {
+    "totalPools": 50,
+    "totalLiquidityUSD": 509802195.68,
+    "priceRange": {
+      "min": 0.004166,
+      "max": 240,
+      "median": 1
+    }
+  }
+}

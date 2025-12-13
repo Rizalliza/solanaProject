@@ -22,7 +22,7 @@ lerna-debug.log*
 keys/
 keypairs/
 wallets/
-*.json
+#*.json
 !package.json
 !package-lock.json
 !tsconfig.json
@@ -42,8 +42,8 @@ pool_analysis_report***.json
 all_pools_*.json
 static_pools_built.json
 pool_registry_comprehensive***.json
-***.js
-***.json
+#***.js
+#***.json
 
 # Output & Logs
 output/
@@ -90,6 +90,15 @@ Thumbs.db
 .nyc_output/
 coverage/
 *.lcov
+
+# Trading Bot Specific - Cache & Generated Files
+pool_registry_cache*. json
+pool_registry_cache_CLEANED*.json
+pool_addresses_only*.json
+pool_analysis_report*.json
+all_pools_*.json
+static_pools_built.json
+pool_registry_comprehensive*.json
 
 # Backup files
 *.bak

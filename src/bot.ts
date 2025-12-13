@@ -82,8 +82,9 @@ export class ArbitrageBot {
 
   private async findArbitrage(tokenA: TokenInfo, tokenB: TokenInfo): Promise<void> {
     // Note: Using 1 unit as a standard for price comparison across DEXes
-    // In production, consider making this configurable per token pair based on
-    // token decimals and liquidity
+    // In production, calculate appropriate amount based on token decimals:
+    // e.g., const amount = Math.pow(10, tokenA.decimals - 2) for 0.01 tokens
+    // or make this configurable per token pair based on liquidity
     const amount = 1;
     
     // Get prices from all DEXes
@@ -185,8 +186,17 @@ export class ArbitrageBot {
       );
       Logger.success(`✅ Buy transaction: ${buyTxSig}`);
       
-      // In production: Wait for confirmation and get actual output amount
-      await sleep(1000);
+      // In production: Wait for proper transaction confirmation
+      // Use connection.confirmTransaction() with transaction signature
+      // and appropriate commitment level (e.g., 'confirmed' or 'finalized')
+      // Example:
+      // const latestBlockhash = await this.connection.getLatestBlockhash();
+      // await this.connection.confirmTransaction({
+      //   signature: buyTxSig,
+      //   blockhash: latestBlockhash.blockhash,
+      //   lastValidBlockHeight: latestBlockhash.lastValidBlockHeight
+      // }, 'confirmed');
+      await sleep(1000); // Placeholder - replace with proper confirmation
     }
 
     // Execute sell trade

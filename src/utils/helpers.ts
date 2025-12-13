@@ -28,7 +28,7 @@ export function loadKeypair(privateKey: string): Keypair | null {
     const decoded = bs58.decode(privateKey);
     return Keypair.fromSecretKey(decoded);
   } catch (error) {
-    Logger.error('Failed to load keypair:', error);
+    Logger.error('Failed to load keypair: Invalid private key format');
     return null;
   }
 }

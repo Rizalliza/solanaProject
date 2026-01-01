@@ -46,7 +46,7 @@
     "dotenv": "^17.2.3",
     "jito-js-rpc": "^0.2.2",
     "mocha": "^11.7.5",
-    "node-fetch": "^2.7.0",
+    "node-fetch": "^3.2.10",
     "uuid": "^13.0.0"
   },
   "devDependencies": {
